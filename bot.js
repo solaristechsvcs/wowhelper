@@ -243,7 +243,7 @@ async function handleArmory(interaction) {
     return privateReply(interaction, 'Enter a valid character name and select the matching region and realm where applicable.');
   }
 
-  await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+  await interaction.deferReply();
   let profile;
   try {
     if (!forever && !(await blizzard.realms(region, edition)).some(entry => entry.slug === realm)) {

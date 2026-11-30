@@ -64,7 +64,7 @@ Choose the edition after `/armory`.
 - `/armory classic` or `/armory era` for Classic or Classic Era.
 - `/armory forever region:North America character:FirstName surname:LastName`. Forever uses full names within each region.
 
-For Retail, Classic, and Classic Era, select the region first, then type in the realm field to filter Blizzard's realm list for that edition. If suggestions are slow on the first request, type another letter to refresh after the list loads. Blizzard's profile data populates the Discord embed. Retail profiles also include a link to the Blizzard Armory.
+For Retail, Classic, and Classic Era, select the region first, then type in the realm field to filter Blizzard's realm list for that edition. If suggestions are slow on the first request, type another letter to refresh after the list loads. Character lookups post the profile embed in the Discord channel where the command was run. Retail profiles also include a link to the Blizzard Armory.
 
 Add `blizzard.clientId` and `blizzard.clientSecret` in `config.js` and restart the bot. Leave `blizzard.realms` empty if you only want character lookup.
 
